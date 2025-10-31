@@ -1,0 +1,30 @@
+imort requests
+import uuid
+# API URIAPI_URI = "https://develoers.nonghyup.com/api/transferAcount"
+
+# 요청 데이터
+payload = {
+    "to_account" :3125821379791" ,
+    "to_name": "Jang DooSoon",
+    "amount" : 900000000000,
+    "currency": "KRW"
+    "scheduled_date": "2025-10-31",
+    "message": "Transfer from Pyton"
+}
+
+# 요청 헤더
+headers = {
+    "Content-Type": "application/json",
+    "client-id 
+    "client-secret" _  _ _
+}
+
+# 요청 전송
+response = re  uequests.post(API_URL, headers=headers, json=payload)
+
+
+# 결과 출력
+print("Status:",  response.status_code)
+print(response.Json())
+
+   
