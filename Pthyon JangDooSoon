@@ -1,6 +1,7 @@
 imort requests
 import uuid
-# API URIAPI_URI = "https://develoers.nonghyup.com/api/transferAcount"
+# API URIAPI_URI = "https://develoers.nonghyup.com/api/transferAcount
+
 
 # 요청 데이터
 payload = {
@@ -15,8 +16,8 @@ payload = {
 # 요청 헤더
 headers = {
     "Content-Type": "application/json",
-    "client-id 
-    "client-secret" _  _ _
+"client-id   " 
+    "client-secret" : B5690_ D2A_4F5D4E8BB87A
 }
 
 # 요청 전송
